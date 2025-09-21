@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Error Handling</title>
+    </head>
+
+    <body>
+
+        <h1 id="result"></h1>
+        <p id="err" style="color:red; font-weight:bold;"></p>
+
+        <script>
+
+            try {
+                color()
+            } catch (error) {
+                document.getElementById("err").innerHTML = error.message
+            }
+        </script>
+    </body>
+</html>
